@@ -1,0 +1,42 @@
+========================================================================
+Experiment 8 - MLP autoencoder on MNIST (local data only)
+========================================================================
+Started: 2026-12-31T13:20:32
+Python: 3.12.14 | OS: Windows-11-10.0.26200-SP0
+PyTorch: 2.14.1+cu130 | device: cuda
+GPU: NVIDIA GeForce RTX 4060 Laptop GPU
+Dataset: MNIST loaded from existing local files (download=False)
+  train samples: 60,000
+  test samples: 10,000
+Model: 784-128-64-128-784 | parameters: 218,192 | bottleneck: 64
+Training: epochs=20, batch_size=64, MSE, Adam(lr=0.001), seed=42
+
+Epoch [ 1/20], Loss: 0.0201  (epoch_mean_mse=0.0377, 5.96s)
+Epoch [ 2/20], Loss: 0.0148  (epoch_mean_mse=0.0164, 6.05s)
+Epoch [ 3/20], Loss: 0.0120  (epoch_mean_mse=0.0127, 6.65s)
+Epoch [ 4/20], Loss: 0.0107  (epoch_mean_mse=0.0106, 7.16s)
+Epoch [ 5/20], Loss: 0.0075  (epoch_mean_mse=0.0093, 7.41s)
+Epoch [ 6/20], Loss: 0.0091  (epoch_mean_mse=0.0084, 7.10s)
+Epoch [ 7/20], Loss: 0.0081  (epoch_mean_mse=0.0077, 6.91s)
+Epoch [ 8/20], Loss: 0.0074  (epoch_mean_mse=0.0072, 6.67s)
+Epoch [ 9/20], Loss: 0.0079  (epoch_mean_mse=0.0069, 6.91s)
+Epoch [10/20], Loss: 0.0058  (epoch_mean_mse=0.0066, 6.71s)
+Epoch [11/20], Loss: 0.0064  (epoch_mean_mse=0.0063, 6.54s)
+Epoch [12/20], Loss: 0.0062  (epoch_mean_mse=0.0061, 6.52s)
+Epoch [13/20], Loss: 0.0053  (epoch_mean_mse=0.0059, 6.53s)
+Epoch [14/20], Loss: 0.0060  (epoch_mean_mse=0.0057, 6.60s)
+Epoch [15/20], Loss: 0.0049  (epoch_mean_mse=0.0056, 6.60s)
+Epoch [16/20], Loss: 0.0045  (epoch_mean_mse=0.0054, 6.63s)
+Epoch [17/20], Loss: 0.0064  (epoch_mean_mse=0.0053, 6.57s)
+Epoch [18/20], Loss: 0.0052  (epoch_mean_mse=0.0052, 6.67s)
+Epoch [19/20], Loss: 0.0054  (epoch_mean_mse=0.0052, 6.66s)
+Epoch [20/20], Loss: 0.0039  (epoch_mean_mse=0.0051, 6.63s)
+
+Finished 20 epochs in 133.48s
+Final train pixel MSE: 0.005039 | Final test pixel MSE: 0.004997
+Saved: D:\wxProgram\lab8_autoencoder\repo\images\02_reconstruction.png
+Saved: D:\wxProgram\lab8_autoencoder\repo\images\01_training_loss.png
+Saved: D:\wxProgram\lab8_autoencoder\repo\images\03_test_mse_by_digit.png
+Saved: D:\wxProgram\lab8_autoencoder\repo\images\04_latent_pca.png
+Saved: D:\wxProgram\lab8_autoencoder\repo\results\epoch_metrics.csv
+Saved: D:\wxProgram\lab8_autoencoder\repo\results\metrics.json
