@@ -1,0 +1,40 @@
+实验七 ResNet 残差网络 —— 实际运行环境
+==================================================
+运行日期：2026-12-31（Asia/Shanghai）
+
+主机
+  Windows 11 家庭版 中文版，版本 10.0.26200，64 位
+  CPU：AMD Ryzen 7 8845H w/ Radeon 780M Graphics
+       8 个物理核心 / 16 个逻辑处理器
+  内存：16,034,476 KB（约 15.3 GiB 可见）
+  GPU：NVIDIA GeForce RTX 4060 Laptop GPU，8188 MiB
+  NVIDIA 驱动：592.00，驱动报告 CUDA Version 13.1
+
+Python 与深度学习环境
+  Python 3.12.14
+  PyTorch 2.14.1+cu130（CUDA 构建，实际使用 cuda:0）
+  torchvision 0.29.1+cu130
+  numpy 2.6.0
+  matplotlib 3.11.2
+  scikit-learn 1.10.0
+  seaborn 0.13.2
+  torchsummary 1.5.1
+
+数据
+  FashionMNIST（由 torchvision.datasets 读取本地缓存）
+  训练集总量 60,000；测试集总量 10,000
+  主实验 n=5：随机抽取 12,000 张训练、2,000 张测试
+  对比实验 n=10：随机抽取 6,000 张训练、1,000 张测试
+  预处理：Resize(224) -> Grayscale(num_output_channels=3) -> ToTensor()
+  未使用额外的随机增强或 ImageNet 均值方差归一化（与参考文档一致）
+
+运行配置
+  设备选择：torch.device('cuda' if torch.cuda.is_available() else 'cpu')
+  本机实际设备：cuda（NVIDIA GeForce RTX 4060 Laptop GPU）
+  batch_size=16；epochs=10；随机种子=42
+  主实验：ResNet18_Weights.DEFAULT，Adam(lr=1e-5)
+  对比实验：预训练模型 Adam(lr=1e-4)，随机初始化模型 Adam(lr=1e-3)
+
+说明
+  本文件记录的是本次实际运行环境。脚本同样支持 CPU，但未在本机 CPU 上
+  重新运行完整的 10 轮训练；README 中的数值均来自上述 GPU 实际运行。

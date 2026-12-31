@@ -1,0 +1,231 @@
+{
+  "protocol": {
+    "dataset": "FashionMNIST",
+    "n": 5,
+    "epochs": 10,
+    "batch_size": 16,
+    "optimizer": "Adam",
+    "lr": 1e-05,
+    "seed": 42,
+    "selection": "numpy.random.default_rng(42).choice",
+    "input": "Resize(224) -> Grayscale(3) -> ToTensor"
+  },
+  "environment": {
+    "python": "3.12.14",
+    "torch": "2.14.1+cu130",
+    "cuda_available": true,
+    "device": "cuda",
+    "device_name": "NVIDIA GeForce RTX 4060 Laptop GPU"
+  },
+  "train_samples": 12000,
+  "test_samples": 2000,
+  "history": [
+    {
+      "epoch": 1,
+      "train_loss": 0.7383925206859907,
+      "test_loss": 0.37088439106941223,
+      "test_accuracy": 0.867,
+      "seconds": 59.496646699961275
+    },
+    {
+      "epoch": 2,
+      "train_loss": 0.33020339914162955,
+      "test_loss": 0.29353521558642387,
+      "test_accuracy": 0.8995,
+      "seconds": 26.2139985000249
+    },
+    {
+      "epoch": 3,
+      "train_loss": 0.24198610337078572,
+      "test_loss": 0.2715567423477769,
+      "test_accuracy": 0.91,
+      "seconds": 26.219071300001815
+    },
+    {
+      "epoch": 4,
+      "train_loss": 0.18736936386922995,
+      "test_loss": 0.24642777585238218,
+      "test_accuracy": 0.9205,
+      "seconds": 26.210231200093403
+    },
+    {
+      "epoch": 5,
+      "train_loss": 0.13901128569990395,
+      "test_loss": 0.2509967822469771,
+      "test_accuracy": 0.9165,
+      "seconds": 26.203107599867508
+    },
+    {
+      "epoch": 6,
+      "train_loss": 0.1042015459438165,
+      "test_loss": 0.25087022753991184,
+      "test_accuracy": 0.923,
+      "seconds": 26.277407000074163
+    },
+    {
+      "epoch": 7,
+      "train_loss": 0.07472658611585696,
+      "test_loss": 0.25455324023310094,
+      "test_accuracy": 0.92,
+      "seconds": 26.24284729990177
+    },
+    {
+      "epoch": 8,
+      "train_loss": 0.052191676137348014,
+      "test_loss": 0.2616416490664706,
+      "test_accuracy": 0.921,
+      "seconds": 26.375666999956593
+    },
+    {
+      "epoch": 9,
+      "train_loss": 0.03892100893178334,
+      "test_loss": 0.257510354148224,
+      "test_accuracy": 0.9245,
+      "seconds": 26.347998299868777
+    },
+    {
+      "epoch": 10,
+      "train_loss": 0.027003157118024926,
+      "test_loss": 0.2549928065752611,
+      "test_accuracy": 0.931,
+      "seconds": 26.249800600111485
+    }
+  ],
+  "final_accuracy": 0.931,
+  "final_test_loss": 0.2549928065752611,
+  "total_seconds": 295.8377014999278,
+  "class_names": [
+    "T-shirt/top",
+    "Trouser",
+    "Pullover",
+    "Dress",
+    "Coat",
+    "Sandal",
+    "Shirt",
+    "Sneaker",
+    "Bag",
+    "Ankle boot"
+  ],
+  "confusion_matrix": [
+    [
+      179,
+      0,
+      2,
+      1,
+      0,
+      0,
+      9,
+      0,
+      0,
+      0
+    ],
+    [
+      0,
+      200,
+      1,
+      2,
+      1,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    [
+      6,
+      0,
+      196,
+      1,
+      8,
+      0,
+      10,
+      0,
+      0,
+      0
+    ],
+    [
+      1,
+      1,
+      5,
+      162,
+      5,
+      0,
+      7,
+      0,
+      0,
+      0
+    ],
+    [
+      0,
+      0,
+      8,
+      2,
+      169,
+      0,
+      12,
+      0,
+      0,
+      0
+    ],
+    [
+      0,
+      0,
+      0,
+      0,
+      0,
+      203,
+      0,
+      3,
+      0,
+      0
+    ],
+    [
+      19,
+      1,
+      6,
+      6,
+      7,
+      0,
+      172,
+      0,
+      1,
+      0
+    ],
+    [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      201,
+      0,
+      4
+    ],
+    [
+      0,
+      0,
+      0,
+      1,
+      1,
+      2,
+      0,
+      0,
+      194,
+      0
+    ],
+    [
+      0,
+      0,
+      0,
+      0,
+      0,
+      3,
+      0,
+      2,
+      0,
+      186
+    ]
+  ]
+}

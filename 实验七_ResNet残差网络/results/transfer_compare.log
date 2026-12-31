@@ -1,0 +1,38 @@
+========================================================================
+Lab 7 - With vs. without ImageNet pretrained weights
+========================================================================
+Started: 2026-12-31T13:04:48
+Device: cuda (NVIDIA GeForce RTX 4060 Laptop GPU)
+PyTorch: 2.14.1+cu130
+Protocol: n=10, epochs=10, batch_size=16, seed=42
+Train samples: 6,000 | Test samples: 1,000
+
+=== Without pretrained weights / random init (Adam lr=1e-3) ===
+Epoch [ 1/10]  Loss: 0.6556  Acc: 0.7530  (37.0s)
+Epoch [ 2/10]  Loss: 0.5303  Acc: 0.8080  (13.1s)
+Epoch [ 3/10]  Loss: 0.5240  Acc: 0.8150  (13.1s)
+Epoch [ 4/10]  Loss: 0.4045  Acc: 0.8590  (13.1s)
+Epoch [ 5/10]  Loss: 0.4300  Acc: 0.8440  (13.1s)
+Epoch [ 6/10]  Loss: 0.3733  Acc: 0.8700  (13.1s)
+Epoch [ 7/10]  Loss: 0.8850  Acc: 0.7420  (13.1s)
+Epoch [ 8/10]  Loss: 0.5139  Acc: 0.8150  (13.1s)
+Epoch [ 9/10]  Loss: 0.3382  Acc: 0.8810  (13.0s)
+Epoch [10/10]  Loss: 0.4208  Acc: 0.8650  (13.1s)
+
+=== With pretrained ImageNet weights (Adam lr=1e-4) ===
+Epoch [ 1/10]  Loss: 0.3541  Acc: 0.8660  (13.1s)
+Epoch [ 2/10]  Loss: 0.2960  Acc: 0.8960  (13.2s)
+Epoch [ 3/10]  Loss: 0.2362  Acc: 0.9170  (13.1s)
+Epoch [ 4/10]  Loss: 0.2721  Acc: 0.9090  (13.1s)
+Epoch [ 5/10]  Loss: 0.2454  Acc: 0.9210  (13.1s)
+Epoch [ 6/10]  Loss: 0.3169  Acc: 0.9080  (13.1s)
+Epoch [ 7/10]  Loss: 0.2911  Acc: 0.9200  (13.1s)
+Epoch [ 8/10]  Loss: 0.3424  Acc: 0.8990  (13.1s)
+Epoch [ 9/10]  Loss: 0.2784  Acc: 0.9280  (13.1s)
+Epoch [10/10]  Loss: 0.3190  Acc: 0.9110  (13.1s)
+
+========================================================================
+Final accuracy: pretrained=0.9110 | no_pretrain=0.8650 | gap=+0.0460
+Final test loss: pretrained=0.3190 | no_pretrain=0.4208
+Saved: D:\wxProgram\lab7_cv\repo\images\03_transfer_comparison.png
+Saved: D:\wxProgram\lab7_cv\repo\results\transfer_comparison_metrics.json
